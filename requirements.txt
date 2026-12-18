@@ -1,0 +1,17 @@
+# Tested with Python 3.13.18 (the version the executed notebook was run with).
+# Libraries imported by the notebook
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+ipython==9.19.1
+# Needed to execute the notebook (jupyter nbconvert --execute)
+ipykernel==7.4.0
+nbconvert==7.18.0
+nbformat==5.11.1
+jupyter_client==8.10.0
+jupyter_core==5.9.1
+# Installed automatically by scikit-learn
+joblib==1.6.0
+threadpoolctl==3.7.0
